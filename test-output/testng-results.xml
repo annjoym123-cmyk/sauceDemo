@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="19" passed="16" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-29T08:37:49 IST" name="Suite" finished-at="2026-04-29T08:38:28 IST" duration-ms="38975">
+    <groups>
+    </groups>
+    <test started-at="2026-04-29T08:37:49 IST" name="Test" finished-at="2026-04-29T08:38:28 IST" duration-ms="38975">
+      <class name="testPkg.sdCheckOutTest">
+        <test-method signature="testTextCheck()[pri:12, instance:testPkg.sdCheckOutTest@510f3d34]" started-at="2026-04-29T08:38:27 IST" name="testTextCheck" finished-at="2026-04-29T08:38:27 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTextCheck -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdCheckOutTest@510f3d34]" started-at="2026-04-29T08:38:27 IST" name="beforemethod" finished-at="2026-04-29T08:38:27 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdCheckOutTest.testTextCheck()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdCheckOutTest@510f3d34]" started-at="2026-04-29T08:38:27 IST" name="browserclose" finished-at="2026-04-29T08:38:27 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testTextCheck status=SUCCESS method=sdCheckOutTest.testTextCheck()[pri:12, instance:testPkg.sdCheckOutTest@510f3d34] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdCheckOutTest@510f3d34]" started-at="2026-04-29T08:38:27 IST" name="beforemethod" finished-at="2026-04-29T08:38:27 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdCheckOutTest.testvalues()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="testvalues()[pri:13, instance:testPkg.sdCheckOutTest@510f3d34]" started-at="2026-04-29T08:38:27 IST" name="testvalues" finished-at="2026-04-29T08:38:28 IST" duration-ms="239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testvalues -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdCheckOutTest@510f3d34]" started-at="2026-04-29T08:38:28 IST" name="browserclose" finished-at="2026-04-29T08:38:28 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testvalues status=SUCCESS method=sdCheckOutTest.testvalues()[pri:13, instance:testPkg.sdCheckOutTest@510f3d34] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdCheckOutTest@510f3d34]" started-at="2026-04-29T08:38:28 IST" name="beforemethod" finished-at="2026-04-29T08:38:28 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdCheckOutTest.testContinue()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="testContinue()[pri:14, instance:testPkg.sdCheckOutTest@510f3d34]" started-at="2026-04-29T08:38:28 IST" name="testContinue" finished-at="2026-04-29T08:38:28 IST" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContinue -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdCheckOutTest@510f3d34]" started-at="2026-04-29T08:38:28 IST" name="browserclose" finished-at="2026-04-29T08:38:28 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testContinue status=SUCCESS method=sdCheckOutTest.testContinue()[pri:14, instance:testPkg.sdCheckOutTest@510f3d34] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdCheckOutTest@510f3d34]" started-at="2026-04-29T08:38:28 IST" name="beforemethod" finished-at="2026-04-29T08:38:28 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdCheckOutTest.testFinish()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="testFinish()[pri:15, instance:testPkg.sdCheckOutTest@510f3d34]" started-at="2026-04-29T08:38:28 IST" name="testFinish" finished-at="2026-04-29T08:38:28 IST" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFinish -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdCheckOutTest@510f3d34]" started-at="2026-04-29T08:38:28 IST" name="browserclose" finished-at="2026-04-29T08:38:28 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testFinish status=SUCCESS method=sdCheckOutTest.testFinish()[pri:15, instance:testPkg.sdCheckOutTest@510f3d34] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testPkg.sdCheckOutTest -->
+      <class name="testPkg.sdLoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:37:49 IST" name="setUp" finished-at="2026-04-29T08:37:51 IST" duration-ms="1969" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:37:52 IST" name="beforemethod" finished-at="2026-04-29T08:37:52 IST" duration-ms="43" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdLoginTest.logininvalidTest(java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="logininvalidTest(java.lang.String,java.lang.String)[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:37:52 IST" name="logininvalidTest" data-provider="logindata" finished-at="2026-04-29T08:38:03 IST" duration-ms="10780" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rugma@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for url to contain "inventory". Current url: "https://www.saucedemo.com/"
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\sojic\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65278}, goog:processID: 23532, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65278/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d1bf5660e38c6b2554f5c3e992a6312a]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for url to contain "inventory". Current url: "https://www.saucedemo.com/"
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\sojic\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65278}, goog:processID: 23532, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65278/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d1bf5660e38c6b2554f5c3e992a6312a
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at testPkg.sdLoginTest.logininvalidTest(sdLoginTest.java:51)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logininvalidTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:38:03 IST" name="browserclose" finished-at="2026-04-29T08:38:03 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logininvalidTest status=FAILURE method=sdLoginTest.logininvalidTest(java.lang.String,java.lang.String)[pri:0, instance:testPkg.sdLoginTest@b3ca52e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:38:03 IST" name="beforemethod" finished-at="2026-04-29T08:38:03 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdLoginTest.logininvalidTest(java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="logininvalidTest(java.lang.String,java.lang.String)[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:38:03 IST" name="logininvalidTest" data-provider="logindata" finished-at="2026-04-29T08:38:13 IST" duration-ms="10813" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ann@test.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12344556]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for url to contain "inventory". Current url: "https://www.saucedemo.com/"
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\sojic\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65278}, goog:processID: 23532, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65278/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d1bf5660e38c6b2554f5c3e992a6312a]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for url to contain "inventory". Current url: "https://www.saucedemo.com/"
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\sojic\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65278}, goog:processID: 23532, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65278/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d1bf5660e38c6b2554f5c3e992a6312a
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at testPkg.sdLoginTest.logininvalidTest(sdLoginTest.java:51)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logininvalidTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:38:13 IST" name="browserclose" finished-at="2026-04-29T08:38:13 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logininvalidTest status=FAILURE method=sdLoginTest.logininvalidTest(java.lang.String,java.lang.String)[pri:0, instance:testPkg.sdLoginTest@b3ca52e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:38:13 IST" name="beforemethod" finished-at="2026-04-29T08:38:13 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdLoginTest.logininvalidTest(java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="logininvalidTest(java.lang.String,java.lang.String)[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:38:13 IST" name="logininvalidTest" data-provider="logindata" finished-at="2026-04-29T08:38:24 IST" duration-ms="10689" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[anu@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[6678788]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for url to contain "inventory". Current url: "https://www.saucedemo.com/"
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\sojic\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65278}, goog:processID: 23532, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65278/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d1bf5660e38c6b2554f5c3e992a6312a]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for url to contain "inventory". Current url: "https://www.saucedemo.com/"
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\sojic\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65278}, goog:processID: 23532, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65278/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d1bf5660e38c6b2554f5c3e992a6312a
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at testPkg.sdLoginTest.logininvalidTest(sdLoginTest.java:51)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logininvalidTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:38:24 IST" name="browserclose" finished-at="2026-04-29T08:38:24 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logininvalidTest status=FAILURE method=sdLoginTest.logininvalidTest(java.lang.String,java.lang.String)[pri:0, instance:testPkg.sdLoginTest@b3ca52e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:38:24 IST" name="beforemethod" finished-at="2026-04-29T08:38:24 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdLoginTest.loginTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="loginTest()[pri:1, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:38:24 IST" name="loginTest" finished-at="2026-04-29T08:38:25 IST" duration-ms="395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:38:25 IST" name="browserclose" finished-at="2026-04-29T08:38:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=sdLoginTest.loginTest()[pri:1, instance:testPkg.sdLoginTest@b3ca52e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testPkg.sdLoginTest@b3ca52e]" started-at="2026-04-29T08:38:28 IST" name="teardown" finished-at="2026-04-29T08:38:28 IST" duration-ms="255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testPkg.sdLoginTest -->
+      <class name="testPkg.sdHomeTest">
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="beforemethod" finished-at="2026-04-29T08:38:25 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdHomeTest.testText()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="testText()[pri:2, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="testText" finished-at="2026-04-29T08:38:25 IST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testText -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="browserclose" finished-at="2026-04-29T08:38:25 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testText status=SUCCESS method=sdHomeTest.testText()[pri:2, instance:testPkg.sdHomeTest@61322f9d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="beforemethod" finished-at="2026-04-29T08:38:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdHomeTest.nameTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="nameTest()[pri:3, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="nameTest" finished-at="2026-04-29T08:38:25 IST" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- nameTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="browserclose" finished-at="2026-04-29T08:38:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=nameTest status=SUCCESS method=sdHomeTest.nameTest()[pri:3, instance:testPkg.sdHomeTest@61322f9d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="beforemethod" finished-at="2026-04-29T08:38:25 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdHomeTest.testLinkCount()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="testLinkCount()[pri:3, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="testLinkCount" finished-at="2026-04-29T08:38:25 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLinkCount -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="browserclose" finished-at="2026-04-29T08:38:25 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLinkCount status=SUCCESS method=sdHomeTest.testLinkCount()[pri:3, instance:testPkg.sdHomeTest@61322f9d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="beforemethod" finished-at="2026-04-29T08:38:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdHomeTest.EnableTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="EnableTest()[pri:4, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="EnableTest" finished-at="2026-04-29T08:38:25 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EnableTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="browserclose" finished-at="2026-04-29T08:38:25 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=EnableTest status=SUCCESS method=sdHomeTest.EnableTest()[pri:4, instance:testPkg.sdHomeTest@61322f9d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="beforemethod" finished-at="2026-04-29T08:38:25 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdHomeTest.AddtextTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="AddtextTest()[pri:5, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="AddtextTest" finished-at="2026-04-29T08:38:25 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddtextTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="browserclose" finished-at="2026-04-29T08:38:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=AddtextTest status=SUCCESS method=sdHomeTest.AddtextTest()[pri:5, instance:testPkg.sdHomeTest@61322f9d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="beforemethod" finished-at="2026-04-29T08:38:25 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdHomeTest.AddClickTest() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="AddClickTest()[pri:6, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:25 IST" name="AddClickTest" finished-at="2026-04-29T08:38:27 IST" duration-ms="2131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddClickTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdHomeTest@61322f9d]" started-at="2026-04-29T08:38:27 IST" name="browserclose" finished-at="2026-04-29T08:38:27 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=AddClickTest status=SUCCESS method=sdHomeTest.AddClickTest()[pri:6, instance:testPkg.sdHomeTest@61322f9d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testPkg.sdHomeTest -->
+      <class name="testPkg.sdCartTest">
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="beforemethod" finished-at="2026-04-29T08:38:27 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdCartTest.myCartClickTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="myCartClickTest()[pri:7, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="myCartClickTest" finished-at="2026-04-29T08:38:27 IST" duration-ms="100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myCartClickTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="browserclose" finished-at="2026-04-29T08:38:27 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=myCartClickTest status=SUCCESS method=sdCartTest.myCartClickTest()[pri:7, instance:testPkg.sdCartTest@6ad82709] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="beforemethod" finished-at="2026-04-29T08:38:27 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdCartTest.removeTextTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="removeTextTest()[pri:8, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="removeTextTest" finished-at="2026-04-29T08:38:27 IST" duration-ms="36" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeTextTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="browserclose" finished-at="2026-04-29T08:38:27 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=removeTextTest status=SUCCESS method=sdCartTest.removeTextTest()[pri:8, instance:testPkg.sdCartTest@6ad82709] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="beforemethod" finished-at="2026-04-29T08:38:27 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdCartTest.yourTextTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="yourTextTest()[pri:9, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="yourTextTest" finished-at="2026-04-29T08:38:27 IST" duration-ms="36" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- yourTextTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="browserclose" finished-at="2026-04-29T08:38:27 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=yourTextTest status=SUCCESS method=sdCartTest.yourTextTest()[pri:9, instance:testPkg.sdCartTest@6ad82709] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="beforemethod" finished-at="2026-04-29T08:38:27 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdCartTest.continueTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="continueTest()[pri:10, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="continueTest" finished-at="2026-04-29T08:38:27 IST" duration-ms="40" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- continueTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="browserclose" finished-at="2026-04-29T08:38:27 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=continueTest status=SUCCESS method=sdCartTest.continueTest()[pri:10, instance:testPkg.sdCartTest@6ad82709] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemethod(java.lang.reflect.Method)[pri:0, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="beforemethod" finished-at="2026-04-29T08:38:27 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testPkg.sdCartTest.checkOutTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="checkOutTest()[pri:11, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="checkOutTest" finished-at="2026-04-29T08:38:27 IST" duration-ms="115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkOutTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testPkg.sdCartTest@6ad82709]" started-at="2026-04-29T08:38:27 IST" name="browserclose" finished-at="2026-04-29T08:38:27 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkOutTest status=SUCCESS method=sdCartTest.checkOutTest()[pri:11, instance:testPkg.sdCartTest@6ad82709] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testPkg.sdCartTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

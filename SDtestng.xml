@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+     
+      <class name="testPkg.sdLoginTest"/>
+      <class name="testPkg.sdHomeTest"/>
+       <class name="testPkg.sdCartTest"/>
+       <class name="testPkg.sdCheckOutTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
